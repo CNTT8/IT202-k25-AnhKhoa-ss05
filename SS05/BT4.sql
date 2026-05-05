@@ -1,0 +1,6 @@
+CREATE DATABASE ss05_bt4 ;
+USE ss05_bt4;
+SELECT *
+FROM Orders
+WHERE reason IN ('KHACH_HUY', 'QUAN_DONG_CUA', 'KHONG_CO_TAI_XE', 'BOM_HANG');
+WHERE reason IN ()

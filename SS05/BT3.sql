@@ -1,0 +1,7 @@
+CREATE DATABASE ss05_bt3 ;
+USE ss05_bt3;
+SELECT driver_id,dri_name,dri_status,trust_score,distance_km
+FROM Drivers
+WHERE status = 'AVAILABLE'
+  AND trust_score >= @min_trust_score
+ORDER BY distance_km ASC, trust_score DESC;
